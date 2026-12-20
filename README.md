@@ -1,27 +1,25 @@
 ### Hi there 👋
 
-Industrial Software & Energy Storage EMS Developer | 储能 EMS & 工业上位机研发工程师
+Embedded Software Engineer (Linux / Energy Storage) | 嵌入式软件工程师（Linux / 储能）
 
-- 🔭 Currently focus on / 目前从事: Energy Storage EMS  & Industrial Software Development (Linux C++ / Qt / STM32)
-- 🎯 Specialist in / 核心属性: Industrial Protocols / 工业协议 (IEC-104, 61850, Modbus, CAN)
-- 💬 Can discuss / 交流领域: IIoT Architecture / 工业物联网架构, Power Edge Computing & Intelligence / 电力边缘计算与网关智能化, Embedded Systems Optimization / 嵌入式系统优化
-- 📝 Blog / 博客: [intent.me](https://intent.me)
-
+- **Focus / 方向**: Embedded Linux & Industrial Protocols (IEC-104 / Modbus / CAN)
+- **Blog / 博客**: [intent.me](https://intent.me)
 
 ---
 
 **Tech Stack / 技术栈**
 
-- **Languages / 语言**: ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-004482?logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-FFD500?logo=gnubash&logoColor=black)
-- **Embedded & Platform / 嵌入式与平台:**: ![Qt](https://img.shields.io/badge/Qt-41CD52?logo=qt&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white) ![Linux](https://img.shields.io/badge/Linux%20-FCC624?logo=linux&logoColor=black) 
-- **Industrial Protocols / 工业协议:**: ![Modbus](https://img.shields.io/badge/Modbus-222222?logo=schneider-electric&logoColor=white) ![CAN](https://img.shields.io/badge/CAN-2E6DB4?logo=bosch&logoColor=white) ![IEC 104/61850](https://img.shields.io/badge/IEC%20104%2F61850-0B7285?logo=siemens&logoColor=white)
-- **Data & Networking / 数据与网络**: ![MQTT](https://img.shields.io/badge/MQTT-660066?logo=mqtt&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![TSDB](https://img.shields.io/badge/TSDB-000000?logo=influxdb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-- **DevOps & Testing / 工程化与测试**: ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)![CMake](https://img.shields.io/badge/CMake-064F8C?logo=cmake&logoColor=white)  ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Google Test](https://img.shields.io/badge/Google%20Test-555555?logo=google&logoColor=white)
+- **Languages / 语言**: ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-004482?logo=c%2B%2B&logoColor=white)
+- **Platform / 平台**: ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Qt 6](https://img.shields.io/badge/Qt%206-41CD52?logo=qt&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
+- **Protocols / 协议**: ![IEC-104](https://img.shields.io/badge/IEC--104-0B7285) ![Modbus](https://img.shields.io/badge/Modbus-222222) ![CAN](https://img.shields.io/badge/CAN-2E6DB4) ![MQTT](https://img.shields.io/badge/MQTT-660066?logo=mqtt&logoColor=white)
+- **Tools / 工具**: ![CMake](https://img.shields.io/badge/CMake-064F8C?logo=cmake&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white) ![GoogleTest](https://img.shields.io/badge/GoogleTest-555555?logo=google&logoColor=white)
+- **Also / 其他**: `Go`, `PostgreSQL`, `Redis`, `Docker` *(device-to-cloud ingestion & integration)*
 
 ---
 
-**Projects / 项目**
-- [![Modbus-Tools](https://img.shields.io/badge/Modbus--Tools-0B7285?logo=github&logoColor=white)](https://github.com/mingyucheng692/Modbus-Tools) —— **Modbus Visual Frame Builder · RT-Parsing |可视化帧构建・实时解析** (Qt/C++)
+**Open Source / 开源**
+
+- [![Modbus-Tools](https://img.shields.io/badge/Modbus--Tools-0B7285?logo=github&logoColor=white)](https://github.com/mingyucheng692/Modbus-Tools) — Cross-platform Modbus master debugging & protocol parser | 跨平台 Modbus 调试和协议解析工具 (`C++20 / Qt 6`)
 
 ---
 
